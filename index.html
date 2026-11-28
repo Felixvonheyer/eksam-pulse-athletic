@@ -6,7 +6,6 @@
     <title>PULSE Athletic</title>
 
     <link rel="stylesheet" href="css/style.css">
-    <script src="js/script.js" def ></script>
 
 </head>
 <body>
@@ -104,62 +103,70 @@
 <!--  SEKTION 2 PRODUCTS  -->
 <!--  --------------------  -->
 
-
-
     <section class="produkt-section">
 
-            <!-- OVERSKRIFT -->
+        <!-- OVERSKRIFT -->
         <div class="section-text">
             <h2 class="section-title" id="farve-ur">Find dit PULSE Core</h2>
         </div>
 
-
-            <!-- CONTAINER FOR PRODUKTERNE -->
-       
-
-            <article class="product-card">
+        <!-- CONTAINER FOR PRODUKTET -->
+        <article class="product-card">
              
+            <!-- IMG CONTAINER -->
+            <div class="product-images">
+                <img id="main-image" src="img/graphic-black.png" alt="ur-for-fra">
+                <div class="thumbnails">
+                    <img id="second-image"src="img/graphic-black-02.png" alt="ur-bagfra">
+                    <img id="third-image" src="img/graphic-black-03.png" alt="ur-fra siden">
+                </div>
+        
+            </div>
 
-                <div class="product-images">
-                    <img src="img/graphic-black.png" alt="ur-for-fra">
-                        <div class="thumbnails">
-                            <img class="more-pictures" src="img/graphic-black-02.png" alt="ur-bagfra">
-                            <img class="more-pictures" src="img/graphic-black-03.png" alt="ur-fra siden">
-                        </div>
+        
+            <!-- TEXT CONTAINER  -->
+            <div class="product-infos">
+        
+                <!-- PRODUKT TITEL -->
+                <div class="product-titel">
+                    <h3>PULSE Core</h3>
+                    <h6>Graphic Black</h6>
                 </div>
 
-                <div class="product-infos">
-                    <div class="product-titel">
-                        <h3>PULSE Core</h3>
-                        <h6>Graphic Black</h6>
-                    </div>
-                    <h5 id="pris">fra 1299kr.</h5>
+                <h5 id="pris">fra 1299kr.</h5>
+                <!-- FARVE KNAPPER  -->
+                <div class="color-button">
+                    <button id="color-option-black"></button>
+                    <button id="color-option-grey"></button>
+                    <button id="color-option-green"></button>
+                </div>
 
-                    <div class="color-button">
-                        <button id="color-option-black"></button>
-                        <button id="color-option-grey"></button>
-                        <button id="color-option-green"></button>
-                    </div>
-                    
-                    <div class="icon-text">
-                        <img src="img/delivery-icon.png" alt="delivery-icon">
-                        <h5>2-5 dage levering</h5>
-                     </div>
-                     <div class="icon-text">
-                        <img src="img/garanti-icon.png" alt="">
-                        <h5>2 år garanti</h5>
-                    </div>
-                    <div class="icon-text">
-                        <img src="img/storage-icon.png" alt="">
-                        <h5>På lager</h5>
-                    </div>
-
-                    <button id="cta-button1"><a href="#" class="cta-button">Køb</a></button>
-                    <button id="cta-button2"><a href="#" class="cta-button">Se mere</a></button>
+                <!-- ICON TEXT  -->
+                <div class="icon-text">
+                    <img src="img/delivery-icon.png" alt="delivery-icon">
+                    <h5>2-5 dage levering</h5>
 
                 </div>
 
-            </article>
+                <!-- ICON TEXT  -->
+                <div class="icon-text">
+                    <img src="img/garanti-icon.png" alt="">
+                    <h5>2 år garanti</h5>
+                </div>
+
+                <!-- ICON TEXT  -->
+                <div class="icon-text">
+                    <img src="img/storage-icon.png" alt="">
+                    <h5>På lager</h5>
+                </div>
+
+                <!-- CTA KNAPPER -->
+                <button id="cta-button1"><a href="#" class="cta-button">Køb PULSE Core</a></button>
+                <button id="cta-button2"><a href="#" class="cta-button">Se mere</a></button>
+
+            </div>
+    
+        </article>
 
 
     </section>
@@ -408,7 +415,9 @@
 </nav>
 
  </footer>
-    
+
+
+<script src="js/script.js"></script>
 </body>
 </html>
 

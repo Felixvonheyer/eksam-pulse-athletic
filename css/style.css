@@ -204,7 +204,7 @@ body {
 .section-title {
   font-size: 40px;
   line-height: 0.95;
-  margin-bottom: 10px;
+  margin-bottom: 5px;
   color: var(--white);
   font-weight: 800;
 }
@@ -267,9 +267,10 @@ article p {
 /*    SECTION 2 FIND DIN PULSE CORE FARVE */
 /*-------------------*/
 
-/* TILPASSER H2 IND I MIDTEN */
 
 
+
+/* CONTAINER AF PRODUKTET */
 .product-card {
   background: var(--black);
   border-radius: 40px;
@@ -280,35 +281,37 @@ article p {
   
     
 }
-
+/* ALLE BILLEDER SAMMEN */
 .product-images {
 display: flex;
 flex-direction: column;
 }
 
-
+/* THUMBNAILS BILLEDER 2,3 TILPASSET STØRELSE */
 .product-images .more-pictures {
   width: 150px;
   height: auto;
 }
 
+/* SÆTTET DEM UNDER HOVEDBILLEDET */
 .product-images .thumbnails {
   display: flex;
   justify-content: center;
 }
 
-
+/* LAVET AFSTAND FRA BILLEDERNE TIL TEXT  */
 .product-infos {
   margin-left: 25px;
   padding: 25px;
 }
-
+/* TILPASSET "PULSE Core" TITEL FONT OG AT H6 RYKKER TÆTTERE PÅ */
 .product-titel h3 {
   font-size: 60px;
   font-weight: 800;
   margin-bottom: 4px;
 }
 
+/* TILPASSET H6 FARVENAVN OG RYKKET TÆTTERE PÅ H3 */
 .product-titel h6 {
 font-size: medium;
 margin-top: -10px;
@@ -317,7 +320,7 @@ color: var(--cta);
 }
 
 
-
+/* GJORT PRIS TITEL STØRRE */
 .product-infos #pris {
   font-size: 25px;
 }
@@ -327,7 +330,7 @@ color: var(--cta);
 
 
 
-
+/* STYLET ALLE TRE BUTTON SOM JEG BRUGER I JS SOM KLIKFUNKTION */
 .color-button button {
   width: 50px;
   height: 50px;
@@ -336,6 +339,8 @@ color: var(--cta);
   margin-top: 25px;
   margin-bottom: 25px;
   margin-right: 20px;
+
+/* INDIVIDUEL FARVE TILPASENDE TIL DE TRE URER  */
 }
 .color-button #color-option-black {
   background: #515153
@@ -351,13 +356,14 @@ color: var(--cta);
 }
 
 
+/* SÆTTES ICON TEXT VED SIDEN AF HINANDEN  */
 .product-infos .icon-text {
   display: flex;
   align-items: center;
   gap: 20px;
   margin-bottom: 20px;
 }
-
+/* TILPASSET FONTEN */
 .product-infos .icon-text h5 {
 font-weight: 150;
   
@@ -366,10 +372,6 @@ font-weight: 150;
 
 
 
-
-
-
-/* CTA BUTTON "Køb" */
 
 
 
