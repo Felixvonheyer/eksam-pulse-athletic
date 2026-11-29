@@ -6,6 +6,7 @@
     <title>PULSE Athletic</title>
 
     <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
 
 </head>
 <body>
@@ -17,18 +18,18 @@
 
     <header>
         <nav id="header-top" aria-label="hovedmenu">
-
-         <img id="pulse-logo" src="img/logo-icon.png" alt="pulse-athletic-logo">
+            <a id="pulse-logo" href="#hero-section"><img id="pulse-logo" src="img/logo-icon.png"alt="pulse-athletic-logo"></a> 
 
             <ul id="menu">
-                <li><a href="#">Produkt</a></li>
+                <li><a href="#produkter">Produkt</a></li>
+                <li><a href="#app">App</a></li>
+                <li><a href="#anmeldelser">Anmeldelser</a></li>
                 <li><a href="#">Nyheder</a></li>
-                <li><a href="#">Kollektion</a></li>
-                <li><a href="#">Anmeldelser</a></li>
                 <li><a href="#">Om os</a></li>
                 <a href="#"><img src="img/shopping-icon.svg" alt="shopping-icon"></a>
                 <a href="#"><img src="img/user-icon.svg" alt="user-icon"> </a>
             </ul>
+            
         </nav>
 
     </header>
@@ -40,14 +41,14 @@
 <!--  HERO SEKTION  -->
 <!--  --------------------  -->
 
-    <section class="hero-section">
+    <section id="hero-section" class="hero-section">
 
         <div class="hero-content">
             <h1 class="h1"> Træn smarter. <br>  Restituer bedre. </h1>
             <p class="pulse-text">PULSE Core kombinerer præcise målinger, intelligent <br> teknologi og et stilrent design, der følger dig hele døgnet.</p>
         
             <button id="cta-button1"><a href="#" class="cta-button">Køb PULSE Core</a></button>
-            <button id="cta-button2"><a href="#" class="cta-button">Se funktioner</a></button>
+            <button id="cta-button2"><a href="#funktioner" class="cta-button">Se funktioner</a></button>
         </div>
 
     </section>
@@ -59,35 +60,35 @@
 
 
 
-    <section class="funktioner-section">
+    <section id="funktioner" class="funktioner-section">
 
-            <!-- OVERSKRIFT -->
+        <!-- OVERSKRIFT -->
         <div class="section-text">
             <h2 class="section-title">Få mere ud af din træning</h2>
             <p class="section-subtitle">Følg din puls, aktivitet, søvn og restitution med PULSE Core.</p>
         </div>
 
-            <!-- CONTAINER (FUNKTIONER OM URET) -->
+        <!-- CONTAINER (FUNKTIONER OM URET) -->
         <div class="funktioner-wrapper">
-
+            <!-- 1 CONTAINER  -->
             <article class="funktioner-card">
                 <img src="img/batteri-icon.svg" class="img" alt="batteri-icon">
                 <h3>Lang batteritid</h3>
                 <p>Brug uret i flere dage uden afbrydelser</p>
             </article>
-
+             <!-- 2 CONTAINER  -->
             <article class="funktioner-card">
                 <img src="img/bluetooth-app-icon.svg" class="img" alt="bluetooth-icon">
                 <h3>Bluetooth</h3>
                 <p>Synkroniserer data med PULSE-appen.</p>
             </article>
-            
+             <!-- 3 CONTAINER  -->
             <article class="funktioner-card">
                 <img src="img/sleep-icon.svg" class="img" alt="soevn-icon">
                 <h3>Restitution og søvn</h3>
                 <p>Se hvornår din krop er klar igen.</p>
             </article>
-
+             <!-- 4 CONTAINER  -->
             <article class="funktioner-card">
                 <img src="img/heart-rate-icon.svg" class="img" alt="hjerte-icon">
                 <h3>Pulsmåling i realtid</h3>
@@ -100,14 +101,14 @@
 
 
  <!-- --------------------  -->
-<!--  SEKTION 2 PRODUCTS  -->
+<!--  SEKTION 2 PRODUKT  -->
 <!--  --------------------  -->
 
-    <section class="produkt-section">
+    <section id="produkter" class="produkt-section">
 
         <!-- OVERSKRIFT -->
         <div class="section-text">
-            <h2 class="section-title" id="farve-ur">Find dit PULSE Core</h2>
+            <h2 class="section-title">Vælg din PULSE Core</h2>
         </div>
 
         <!-- CONTAINER FOR PRODUKTET -->
@@ -116,6 +117,7 @@
             <!-- IMG CONTAINER -->
             <div class="product-images">
                 <img id="main-image" src="img/graphic-black.png" alt="ur-for-fra">
+
                 <div class="thumbnails">
                     <img id="second-image" class="more-pictures" src="img/graphic-black-02.png" alt="ur-bagfra">
                     <img id="third-image" class="more-pictures" src="img/graphic-black-03.png" alt="ur-fra siden">
@@ -134,6 +136,7 @@
                 </div>
 
                 <h5 id="pris">fra 1299kr.</h5>
+
                 <!-- FARVE KNAPPER  -->
                 <div class="color-button">
                     <button id="color-option-black"></button>
@@ -145,7 +148,6 @@
                 <div class="icon-text">
                     <img src="img/delivery-icon.png" alt="delivery-icon">
                     <h5>2-5 dage levering</h5>
-
                 </div>
 
                 <!-- ICON TEXT  -->
@@ -176,21 +178,21 @@
 <!--  SEKTION 3 PULSE CORE APPEN  -->
 <!--  --------------------  -->
 
-    <section class="pulseapp-section">
+    <section id="app" class="pulseapp-section">
 
-             <!-- OVERSKRIFT -->
+        <!-- OVERSKRIFT -->
         <div class="section-text">
             <h2 class="section-title">Fra målinger til fremskridt</h2>
             <p class="section-subtitle">Få overblik over din træning, søvn og restitution i PULSE-appen.</p>
         </div>
 
 
-            <!-- CONTAINER (DET SORTE BAGGRUND fx) -->
+        <!-- CONTAINER (DET SORTE BAGGRUND fx) -->
         <div class="pulseapp-wrapper">
 
-            <div id="pulseapp-text" >
+            <div id="pulseapp-text">
         
-                    <!-- TEXT OG ICON AFSNIT -->
+                <!-- TEXT OG ICON AFSNIT -->
                 <article class="pulseapp-card">
                     <img src="img/person-icon.svg" class="icon" alt="person-icon">
 
@@ -200,53 +202,55 @@
                     </div>
 
                 </article>
-                    <!-- TEXT OG ICON AFSNIT -->
+
+                <!-- TEXT OG ICON AFSNIT -->
                 <article class="pulseapp-card">
                     <img src="img/goal-icon.svg" class="icon" alt="mål-icon">
-                     <div class="pulseapp-card-text">
+
+                    <div class="pulseapp-card-text">
                         <h3>Mål og motivation</h3>
                         <p>Sæt personlige mål, følg dine fremskridt og hold motivationen.</p>
                     </div>
                 </article>
-                    <!-- TEXT OG ICON AFSNIT -->
+
+                <!-- TEXT OG ICON AFSNIT -->
                 <article class="pulseapp-card">
                     <img src="img/running-icon.svg" class="icon" alt="løb-icon">
-                     <div class="pulseapp-card-text">
+
+                    <div class="pulseapp-card-text">
                         <h3>Automatisk træningsdata</h3>
                         <p>Registrer aktivitet, distance og kalorier </p>
                     </div>
                 </article>
 
-                    <!-- CTA BUTTON -->
-                  <button id="cta-button1"><a href="#" class="cta-button">Download PULSE-appen</a></button>
+                <!-- CTA BUTTON -->
+                <button id="cta-button1"><a href="#" class="cta-button">Download PULSE-appen</a></button>
             
             </div>
-                <!-- IMG AF UR OG APPEN -->
+
+            <!-- IMG AF UR OG APPEN -->
             <div class="pulseapp-img">
                 <img id="app-watch" src="img/app-watch.png" alt="pulse-core-app">
                 <img id="app-phone" src="img/app-phone.png" alt="mobil-app">
             </div>
             
-    
-
         </div>
 
     </section>
 
 
 
-
  <!-- --------------------  -->
-<!--  SEKTION 4 BRUGERANMELDELSER TRUSTPILOT  -->
+<!--  SEKTION 4 ANMELDELSER  -->
 <!--  --------------------  -->
 
 
-<section class="reviews-section">
+<section id="anmeldelser" class="reviews-section">
 
-         <!-- OVERSKRIFT -->
-    <div class="section-text">
-        <h2 class="section-title" id="farve-ur">Hvad brugerne siger</h2>
-    </div>
+        <!-- OVERSKRIFT -->
+        <div class="section-text">
+            <h2 class="section-title">Hvad brugerne siger</h2>
+        </div>
 
 
         <!-- CONTAINER SOM HAR MAGT OVER DE TRE BOX -->
@@ -262,6 +266,7 @@
                     <img src="img/star-icon.svg" class="star-icon" alt="star4">  
                     <img src="img/star-icon.svg" class="star-icon" alt="star5"> 
                 </div>
+
                <!-- TEXT -->
                 <h3>Nem at bruge, og træningsdatoerne er hurtigt forståelse. Appen også lækkert" </h3>
 
@@ -273,9 +278,9 @@
                         <p>Mads, 24 år</p>
                     </div>
                     
-                 <img src="img/trust-pilot-icon.svg" alt="">
+                    <img src="img/trust-pilot-icon.svg" alt="">
                 </span>
-
+ 
             </article>
 
             <!--BOX2  -->
@@ -288,6 +293,7 @@
                     <img src="img/star-icon.svg" class="star-icon" alt="star4"> 
                     <img src="img/star-icon.svg" class="star-icon" alt="star5">  
                 </div>
+
                 <!-- TEXT -->
                 <h3>"Jeg kan tydeligt følge min søvn og restitution fra dag til dag. Rigtigt godt fitnessur!" </h3>
 
@@ -299,10 +305,11 @@
                         <p>Lukas, 26 år</p>
                     </div>
                     
-                 <img src="img/trust-pilot-icon.svg" alt="">
+                    <img src="img/trust-pilot-icon.svg" alt="">
                 </span>
 
             </article>
+
             <!-- BOX3 -->
             <article class="anmeldelser-card">
 
@@ -325,7 +332,7 @@
                         <p>Marie, 20 år</p>
                     </div>
 
-                 <img src="img/trust-pilot-icon.svg" alt="">
+                    <img src="img/trust-pilot-icon.svg" alt="">
                 </span>
 
             </article>
@@ -336,11 +343,13 @@
 </main>
 
 
-
+ <!-- --------------------  -->
+<!--  FOOTER  -->
+<!--  --------------------  -->
 <footer class="footer">
 
-
-<nav class="footer-links" aria-label="Hjælp og information">
+<!-- OM OS  -->
+<nav class="footer-links" aria-label="Om os">
 
     <ul>
         <h3>Om os</h3>
@@ -349,15 +358,12 @@
         <li><a href="#">Karriere/Job</a></li>
         <li><a href="#"> FAQ</a></li>
         <li> <img src="" alt=""><a href="#"><img id="social-media" src="img/social-media.svg" alt=""></a></li>
- 
-
-</nav>
-    </ul>    
+    </ul>  
 
 </nav>
 
-
-<nav class="footer-links" aria-label="Hjælp og information">
+<!-- PRODUKTER  -->
+<nav class="footer-links" aria-label="Produkter">
 
     <ul>
         <h3>Produkter</h3>
@@ -369,11 +375,8 @@
 
 </nav>
 
-
-
-
-
-<nav class="footer-links" aria-label="Hjælp og information">
+<!-- INFORMATIONER -->
+<nav class="footer-links" aria-label="Informationer">
 
     <ul>
         <h3>Informationer</h3>
@@ -386,7 +389,8 @@
 
 </nav>
 
-<nav class="footer-links" aria-label="Hjælp og information">
+<!-- Hjælp -->
+<nav class="footer-links" aria-label="Hjælp">
 
     <ul>
         <h3>Hjælp</h3>
@@ -399,12 +403,13 @@
 
 </nav>
 
-<nav class="footer-links" aria-label="Hjælp og information">
+<!-- Newsletter -->
+<nav class="footer-links" aria-label="Newsletter">
 
     <ul>
         <h3>Newsletter</h3>
         <li><a href="#">Få nyheder og <br> eksklusive tilbud direkte <br> i din indbakke </a></li>
-
+        <!-- CONTAINER FOR E-MAILADRESSE -->
         <div id="newsletter">
             <h5>E-mailadresse</h5>
             <button id="cta-button1"><a href="#" class="cta-button"><p id="cta-tilmed">Tilmed</p></a></button>
@@ -416,8 +421,6 @@
 
  </footer>
 
-
-<script src="js/script.js"></script>
 </body>
 </html>
 

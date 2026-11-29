@@ -13,23 +13,28 @@
   linear-gradient(180deg,
     #0E1211 0%,
     #558628 45%,
-    #558628 55%,
+    #37561a 55%,
     #0E1211 100%);
   --black:#0E1211;
   --white: #ffffff;
   --cta:#74AE24
 }
 
+html {
+  scroll-behavior: smooth;
+}
+
 /* <header> */
 
 header {
-  position: absolute;
+  position: sticky;
   top: 0;
   left: 0;
   width: 100%;
-  z-index: 10;
+  z-index: 1000;
+  background: rgba(14, 18, 17, 0.85);
+  backdrop-filter: blur(5px);
 }
-
 
 #header-top {
     height: 95px;
@@ -51,7 +56,7 @@ header {
     justify-content: space-around;
     align-items: center;
     margin: 0;
-    padding: 7px;
+    padding: 1px;
     list-style: none;
 }
 
@@ -65,7 +70,6 @@ header {
 }
 
 #menu a:hover {
-    text-decoration: underline;
     font-size: 17px;
 }
 
@@ -212,7 +216,6 @@ body {
 .section-subtitle {
   font-size: 17px;
   color: var(--white);
-  margin-bottom: 5px;
   line-height: 1.0;
   font-weight: 100;
 }
@@ -223,7 +226,7 @@ body {
   flex-wrap: wrap;
   gap: 24px;
   justify-content: center;
-  margin-bottom: 100px
+  margin-bottom: 50px
   
 } 
 
@@ -241,7 +244,7 @@ body {
   
 
 }
-/* HAR TILPASSET IMG FOR AT SKABE SIMILARITY */
+/* HAR TILPASSET IMG/ICONS FOR AT SKABE SIMILARITY */
 .funktioner-card img {
   width: 60px;
   height: 60px;
@@ -267,6 +270,10 @@ article p {
 /*    SECTION 2 FIND DIN PULSE CORE FARVE */
 /*-------------------*/
 
+.produkt-section h2 {
+  text-align: center;
+  margin-bottom: -100px;
+}
 
 
 
@@ -278,6 +285,7 @@ article p {
   margin: 80px;
   color: var(--white);
   display: flex;
+  
   
     
 }
@@ -452,6 +460,10 @@ font-weight: 150;
 /*    SECTION 4 ANMELDELSER TRUST PILOT*/
 /*-------------------*/
 
+
+.reviews-section h2 {
+  text-align: center;
+}
 
  /* DIV DER STYRER ALT I DENNE SEKTION  */
 .anmeldeser-wrapper {
