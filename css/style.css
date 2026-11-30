@@ -1,6 +1,6 @@
-/* style reset */
 
 
+/* MONTSERRAT FONT HENTET FRA GOOGLE FONTS */
 @import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
 
 
@@ -20,12 +20,14 @@
   --cta:#74AE24
 }
 
+/* GØR THE SMOOTH FRA A TIL B NÅR MAN FX CLICKER PÅ CTA BUTTON */
 html {
   scroll-behavior: smooth;
 }
 
-/* <header> */
 
+
+/* HEADER HELE NAVIGATION CONTAINER */
 header {
   position: sticky;
   top: 0;
@@ -36,20 +38,21 @@ header {
   backdrop-filter: blur(5px);
 }
 
+/* NAVIGATION */
 #header-top {
     height: 95px;
     display: flex;
     justify-content: space-between;
     align-items: center;
 }
-
+/* PULSE ATHLETIC LOGO */
 #pulse-logo {
     top: 2%;
     width: 100px;
     margin: 50px;
 }
 
-/* Nav baren  */
+/* NAV BAR UL LI */
 
 #menu {
     display: flex;
@@ -75,12 +78,16 @@ header {
 
 
 
-/* body */
+
+/*---------------*/
+/* BODY SECTION */
+/*-------------*/
 
 body {
   background: var(--gradientbackground);
   margin: 0;
 }
+
 
 /*---------------*/
 /* HERO SECTION */
@@ -104,7 +111,7 @@ body {
 }
 
 
-/* Boksen med alt teksten */
+/* CONTAINER MED TEXT OG CTA-BUTTON */
 .hero-content {
     left: 100px;
     top: 195px;
@@ -112,7 +119,7 @@ body {
   max-width: 900px;
   z-index: 2;
 }
-
+/* OVERSKRIFT FÅR H1 */
 .hero-content h1 {
   font-size: 85px;
   line-height: 0.95;
@@ -121,7 +128,7 @@ body {
   font-weight: 800;
 }
 
-
+/* UNDERSKRIFT FÅR P */
 .hero-content .pulse-text {
   font-size: 17px;
   color: var(--white);
@@ -136,8 +143,9 @@ body {
 
 
 
+/* CTA-BUTTONS */
 
-
+/* TILPASSET FORM,FARVE I CTA1 */
 #cta-button1 {
   background: var(--cta);
   border: none;
@@ -147,7 +155,7 @@ body {
   margin-right: 30px;
 }
 
-
+/* FONT INDE I KNAPPEN */
 #cta-button1 a {
     display: inline-block;
     color: white; 
@@ -157,6 +165,7 @@ body {
     font-size: 18px;
 }
 
+/* TILPASSET FORM,FARVE I CTA2 */
 #cta-button2 {
   background: transparent;
   border: 2px solid var(--white);;
@@ -165,7 +174,7 @@ body {
   margin-top: 20px;
 }
 
-
+/* FONT INDE I KNAPPEN */
 #cta-button2 a {
     display: inline-block;
     color: white; 
@@ -176,14 +185,14 @@ body {
 }
 
 
-
+/* LAVER SAMME STØRRELSE */
 #cta-button1,
 #cta-button2 {
   width: 230px;
   height: 60px;
   padding: 0;
 }
-
+/* LAVER KNAPPERNE VED SIDEN AF HINANDEN */
 #cta-button1 a,
 #cta-button2 a {
   display: flex;
@@ -204,7 +213,7 @@ body {
   color: var(--white)
 }
 
-/* OVERSKRIFT  */
+/* OVERSKRIFT FOR H2  */
 .section-title {
   font-size: 40px;
   line-height: 0.95;
@@ -213,6 +222,7 @@ body {
   font-weight: 800;
 }
 
+/* UNDERSKRIFT FOR P  */
 .section-subtitle {
   font-size: 17px;
   color: var(--white);
@@ -270,6 +280,7 @@ article p {
 /*    SECTION 2 FIND DIN PULSE CORE FARVE */
 /*-------------------*/
 
+/* PUTTER H2 I MIDTEN */
 .produkt-section h2 {
   text-align: center;
   margin-bottom: -100px;
@@ -379,10 +390,6 @@ font-weight: 150;
 
 
 
-
-
-
-
 /*------------------ */
 /*    SECTION 3 PULSE CORE APPEN */
 /*-------------------*/
@@ -460,7 +467,7 @@ font-weight: 150;
 /*    SECTION 4 ANMELDELSER TRUST PILOT*/
 /*-------------------*/
 
-
+/* PUTTER TEXTEN H2 I MIDTEN */
 .reviews-section h2 {
   text-align: center;
 }
@@ -509,7 +516,7 @@ font-weight: 150;
 /* HELE FOOTEREN */
 /* -------------------- */
 
-
+/* CONTAINER FOR HELE FOOTEREN */
 .footer {
   background-color: var(--black);
   display: flex;
@@ -519,8 +526,7 @@ font-weight: 150;
   
 }
 
-
-
+/* CONTAINER FOR HVERT NAV SYSTEM (TITEL, UNDERPUNKTER) */
 .footer-links {
 padding: 50px;
 display: flex;
@@ -530,12 +536,14 @@ color: white;
 
 }
 
+/* FJERNET LIST STYLE OG LAVET LIDT AFSTAND TIL TITEL */
 .footer-links li  {
 list-style: none;
 margin-top: 5px;
 
 }
 
+/* TILPASSET UNDERPUNKTERNES FONT,WEIGHT OSV. */
 .footer-links a {
    text-decoration:none;
    color: white;
@@ -544,7 +552,7 @@ margin-top: 5px;
 
 }
 
-
+/* CONTAINER FOR NEWSLETTER MED HVID BAGGRUND */
 .footer-links #newsletter {
   background: #ffffff;
   border-radius: 10px;
@@ -553,7 +561,7 @@ margin-top: 5px;
 }
 
 
-
+/* TILFØJET CTA BUTTON */
 .footer-links #cta-button1 {
   background: var(--cta);
   border: none;
@@ -566,52 +574,18 @@ margin-top: 5px;
   justify-content: center;
   font-size:xx-small
 }
-
+/* LAVET EN CONTAINER FOR NEWSLETTER TILPASSET CTA TEXT */
 .footer-links #newsletter p {
   color:white;
   padding: 5px;
   font-size: x-small;
 }
 
-
+/* TILAPSSET H5 "E-MAILADRESSE" */
 .footer-links #newsletter h5 {
   color: var(--black);
   padding: 10px;
   font-size: x-small;
   font-weight: 200;
   margin-top: 20px;
-}
-
-
-
-
-
-
-
-
-
-
-
-/* Copyright */
-
-.footer-bottom small {
-    font-size: 11px;
-    color: var(--white);
-}
-
-.footer-bottom a{
-
-color: var(--white);
-font-size: 11px;
-text-decoration: none;
-
-}
-
-.footer-bottom a:hover {
-    text-decoration: underline;
-       color: var(--green)
-}
-
-body{
-margin: 0;
 }
