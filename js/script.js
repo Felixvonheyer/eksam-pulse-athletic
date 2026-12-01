@@ -5,7 +5,7 @@
 const pulseCore = [
     {
     name:"Graphic Black",
-    id:"black",
+    id:1,
     price:1299,
     battery:"10 days",
     color:"black",
@@ -17,10 +17,10 @@ const pulseCore = [
 
     {
     name:"Titanium Grey",
-    id:"grey",
+    id:2,
     price:1299,
     battery:"10 days",
-    color:"black",
+    color:"grey",
     heartRate:"24/7",
     waterProof:"5 ATM",
     bluetooth:"5.3",
@@ -29,10 +29,10 @@ const pulseCore = [
 
     {
     name:"Forest Green",
-    id:"green",
+    id:3,
     price:1299,
     battery:"10 days",
-    color:"black",
+    color:"green",
     heartRate:"24/7",
     waterProof:"5 ATM",
     bluetooth:"5.3",
@@ -46,21 +46,18 @@ console.log(pulseCore);
 
 
 
+//----------------- //
+// DOM SELEKTION
+//----------------- //
 
 
-// DOM MANIPULATION (HENTER KNAPPER, IMG, OG TEXT FRA HTML)
-
-// 3 BUTTON FARVER SOM JEG BRUGER SOM KNAPPER 
-const buttonBlack = document.getElementById("color-option-black")
-const buttonGrey = document.getElementById("color-option-grey")
-const buttonGreen = document.getElementById("color-option-green")
-
+// 3 BUTTONS BLACK, GREY, GREEN SAMLET SOM EN CLASS
+const colorButtons = document.querySelectorAll(".buttons");
 
 // URETS BILLEDER 
 const mainImage = document.getElementById("main-image")
-const secondImage =document.getElementById("second-image")
-const thirdImage =document.getElementById("third-image")
-
+const secondImage = document.getElementById("second-image")
+const thirdImage = document.getElementById("third-image")
 
 // URETS NAVN 
 const textColor = document.getElementById("name-watch")
@@ -68,33 +65,20 @@ const textColor = document.getElementById("name-watch")
 
 
 
-// CLICK FUNKTION FOR BLACK KNAPP 
-buttonBlack.addEventListener("click",function(urObj) {
-console.log("uret Graphic black blev clicked");
-mainImage.src = "img/graphic-black.png"
-secondImage.src = "img/graphic-black-02.png"
-thirdImage.src = "img/graphic-black-03.png"
-textColor.textContent = "Graphic Black";
+function updateWatch(watch) {           // watch.images = dot notation
+    mainImage.src = watch.images[0];    // [0] =  index(man starter altid med 0 som første)
+    secondImage.src = watch.images[1];
+    thirdImage.src = watch.images[2];
+    textColor.textContent = watch.name;
+}
+
+
+colorButtons.forEach((item, index) => {
+
+    item.addEventListener("click", () => {
+  
+        // Kald updateWatch med det rigtige objekt
+  updateWatch(pulseCore[index]);
+    });
+
 });
-
-// CLICK FUNKTION FOR GREY KNAPP 
-buttonGrey.addEventListener("click",function(urObj) {
-console.log("uret Titanium grey blev clicked");
-mainImage.src = "img/titanium-grey.png"
-secondImage.src = "img/titanium-grey-02.png"
-thirdImage.src = "img/titanium-grey-03.png"
-textColor.textContent = "Titanium grey";
-});
-
-
-// CLICK FUNKTION FOR GREEN KNAPP 
-buttonGreen.addEventListener("click",function(urObj) {
-console.log("uret Forest green blev clicked");
-mainImage.src = "img/forest-green.png"
-secondImage.src = "img/forest-green-02.png"
-thirdImage.src = "img/forest-green-03.png"
-textColor.textContent = "Forest Green";
-});
-
-
-
