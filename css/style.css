@@ -114,7 +114,7 @@ body {
 /* CONTAINER MED TEXT OG CTA-BUTTON */
 .hero-content {
     left: 100px;
-    top: 195px;
+    top: 160px;
   position: absolute;
   max-width: 900px;
   z-index: 2;
@@ -202,6 +202,16 @@ body {
   height: 100%;
   padding: 0;
 }
+
+.hero-section .arrow {
+ filter: drop-shadow(0px 10px 5px var(--black));
+  position: absolute;
+  bottom: 170px;
+  right:50%
+  
+}
+
+
 
 
 /*------------------ */
