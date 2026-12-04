@@ -555,12 +555,41 @@ margin-top: 5px;
 
 /* TILPASSET UNDERPUNKTERNES FONT,WEIGHT OSV. */
 .footer-links a {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 10px;
    text-decoration:none;
    color: white;
    font-weight: 100;
    font-size: small;
 
 }
+
+.footer-links .icons {
+  width: 1px;
+  height: auto;
+  display: flex;
+  flex-direction: column;
+
+}
+
+.footer-links .social-media {
+position: relative;
+  width: 20px;
+  height: auto;
+  margin-top: 5px; 
+}
+
+
+.footer-links .social-media a {
+position: relative;
+  width: 20px;
+  height: auto;
+  margin-top: 5px; 
+}
+
+
 
 /* CONTAINER FOR NEWSLETTER MED HVID BAGGRUND */
 .footer-links #newsletter {

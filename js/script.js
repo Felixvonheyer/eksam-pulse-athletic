@@ -63,8 +63,6 @@ const thirdImage = document.getElementById("third-image")
 const textColor = document.getElementById("name-watch")
 
 
-
-// FUNCTION MODTAGER ET UR-OBJEKT FRA MIN LISTE OG OPDATERER DET I HTML 
 function updateWatch(watch) {           // watch.images = dot notation
     mainImage.src = watch.images[0];    // [0] =  index(man starter altid med 0 som første)
     secondImage.src = watch.images[1];
@@ -74,8 +72,16 @@ function updateWatch(watch) {           // watch.images = dot notation
 
 
 // forEach GENNEMGÅR ALLE TRE KNAPPER 
-colorButtons.forEach((item, index) => { 
+colorButtons.forEach((item, index) =>
+{ 
 // ITEM ER VORES TRE BUTTONS - TILFØJER CLICK FUNKTION 
-item.addEventListener("click", () => {updateWatch(pulseCore[index]);});
+item.addEventListener("click",() => {
+updateWatch(pulseCore[index]);});
 
 });
+
+
+// => er det samme som function (alternativ måde at skrive function på )
+
+// (item, index) => - MED ARROW
+// function (item, index) - UDEN ARROW
